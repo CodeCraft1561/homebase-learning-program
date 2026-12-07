@@ -1,0 +1,47 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #172536;
+  background: #f4f7fa;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  padding: 20px;
+  background: #102b46;
+  color: white;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  color: #174d72;
+  font-size: 2.5rem;
+}
+
+h2 {
+  color: #174d72;
+}
+
+p {
+  max-width: 700px;
+}
+
+footer {
+  padding: 20px;
+  background: #102b46;
+  color: white;
+  text-align: center;
+}
